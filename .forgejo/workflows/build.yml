@@ -10,7 +10,7 @@ on:
 jobs:
   rust:
     name: Rust quality checks and build
-    runs-on: ci-rust
+    runs-on: rust/freebsd/amd64
     timeout-minutes: 20
     steps:
       - name: Install workflow prerequisites

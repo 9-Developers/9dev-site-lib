@@ -9,4 +9,4 @@ edition = "2024"
 keywords = ["fingerprint", "htmx", "icons", "theme", "web"]
 license = "BSD-3-Clause"
 readme = "README.md"
-repository = "https://git.9dev.tech/9-Developers/fulla.fyi"
+repository = "https://git.9dev.tech/9-Developers/9dev-site-lib"

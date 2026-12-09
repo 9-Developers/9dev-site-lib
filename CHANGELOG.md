@@ -20,6 +20,8 @@ and this project adheres to
 
 ### Fixed
 
+- Crate `repository` metadata now points at the 9dev-site-lib repository instead of Fulla.
+
 ### Removed
 
 ## nine_dev_site_lib - 0.9.0 (2026-11-21)

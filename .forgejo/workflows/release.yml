@@ -9,7 +9,7 @@ on:
 jobs:
   validate:
     name: Validate release
-    runs-on: ci-rust
+    runs-on: rust/freebsd/amd64
     timeout-minutes: 5
     steps:
       - name: Check out repository
@@ -40,7 +40,7 @@ jobs:
   publish:
     name: Publish tagged crate to crates.io
     needs: [build, security]
-    runs-on: ci-rust
+    runs-on: rust/freebsd/amd64
     timeout-minutes: 20
     steps:
       - name: Check out repository
@@ -57,7 +57,7 @@ jobs:
   release:
     name: Create release
     needs: publish
-    runs-on: node-24
+    runs-on: node-24/trixie/amd64
     timeout-minutes: 5
     steps:
       - name: Install release prerequisites
