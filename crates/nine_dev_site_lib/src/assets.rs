@@ -52,6 +52,7 @@ pub mod icons {
         DOWNLOAD => "download.svg",
         EMAIL => "email.svg",
         FACEBOOK => "facebook.svg",
+        FORGEJO => "forgejo.svg",
         GITHUB => "github.svg",
         GIT_BRANCH => "git-branch.svg",
         GITLAB => "gitlab.svg",

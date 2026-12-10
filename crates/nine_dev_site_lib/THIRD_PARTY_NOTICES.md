@@ -78,13 +78,26 @@ sources below are the upstream artwork used for **this crate**. Each SVG wraps
 the artwork in a symbol named `icon` with inherited `currentColor`. The artwork
 licenses do not grant trademark rights. Use brand marks to identify their
 respective services and follow the owners' guidelines, including
-[Discord's](https://discord.com/branding) and [GitHub's](https://brand.github.com/foundations/logo).
+[Discord's](https://discord.com/branding), [Forgejo's](https://codeberg.org/forgejo/meta/src/branch/readme/branding/README.md)
+and [GitHub's](https://brand.github.com/foundations/logo).
 
 ### Font Awesome Free 6.7.2 — CC BY 4.0
 
 [`patreon.svg`](https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/svgs/brands/patreon.svg)
 is copyright 2024 Fonticons, Inc., and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 This crate wraps the original path in a `currentColor` symbol and preserves the upstream viewBox.
+
+### Forgejo logo — CC BY-SA 4.0
+
+`forgejo.svg` is adapted from the Forgejo logo, created by
+[Caesar Schinas](https://caesarschinas.com/) and licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+([Forgejo branding](https://codeberg.org/forgejo/meta/src/commit/9810d8469ab58d4604ed222eb2a47f90d2bc03fc/branding/README.md#logo)).
+The path is the [Simple Icons outline](https://github.com/simple-icons/simple-icons/blob/218d8bebc0e87bba0dd5a998efca87d0bff05379/icons/forgejo.svg)
+of the [official monochrome logo](https://codeberg.org/forgejo/meta/src/commit/9810d8469ab58d4604ed222eb2a47f90d2bc03fc/branding/logo/forgejo-monochrome.svg),
+which converts its strokes to a filled 24×24 path. This crate removes the
+`<title>` and wraps the path in a `currentColor` symbol. This adapted SVG is
+licensed under CC BY-SA 4.0; that license does not extend to the rest of this crate.
 
 ### Bootstrap Icons v1.13.1 — MIT
 

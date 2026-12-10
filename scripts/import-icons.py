@@ -12,6 +12,7 @@ DEST = (
 )
 BOOTSTRAP = "twbs/icons/ce0e49dd063243118a115f17ad1fe1fe7576d552/icons/"
 MONO = "mono-company/mono-icons/43fac75e3d5ff38a55588e8c94a02ed96003a6ac/svg/"
+SIMPLE_ICONS = "simple-icons/simple-icons/218d8bebc0e87bba0dd5a998efca87d0bff05379/icons/"
 ANILIST = "AniList/submission-manual/c30e98afdb152869756458e94a3054041d107305/docs/.vuepress/public/logo.png"
 NS = "{http://www.w3.org/2000/svg}"
 
@@ -119,6 +120,10 @@ def icons():
         )
     )
     yield "git-branch", symbol(branch.attrib["viewBox"], branch)
+    forgejo = ET.fromstring(fetch(SIMPLE_ICONS + "forgejo.svg"))
+    # Drop the accessible <title>; IconLink names the link itself.
+    paths = [child for child in forgejo if child.tag != NS + "title"]
+    yield "forgejo", symbol(forgejo.attrib["viewBox"], paths)
 
 
 if __name__ == "__main__":

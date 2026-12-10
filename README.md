@@ -112,7 +112,8 @@ if let Some(icon) = assets::lookup(uri.path()) {
 // Continue with the site's own asset lookup.
 ```
 
-Use `assets::icons::GIT_BRANCH` for a generic repository link,
+Use `assets::icons::FORGEJO` for a Forgejo instance (its artwork is CC BY-SA 4.0;
+see the notices), `assets::icons::GIT_BRANCH` for a generic repository link,
 `assets::icons::RSS` for a feed, and `assets::icons::PATREON` for a Patreon link. Include
 `nine_dev_site_lib::THIRD_PARTY_NOTICES` on the site's
 licenses page; brand marks remain subject to their owners' usage guidelines.
