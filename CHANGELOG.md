@@ -11,13 +11,13 @@ and this project adheres to
 ### Added
 
 - `nine_dev_site_lib::assets::icons::FORGEJO` for Forgejo links. Its artwork is
-  CC BY-SA 4.0; see `THIRD_PARTY_NOTICES.md`.
+  CC BY-SA 4.0; see `crates/nine_dev_site_lib/THIRD_PARTY_NOTICES.md`.
 
 ### Changed
 
 - **nine_dev_site_lib:** the `telemetry` OTLP exporter uses rustls (aws-lc-rs) with the
-  platform certificate verifier instead of native-tls. Sites no longer link OpenSSL;
-  container images still need a CA certificate bundle.
+  platform certificate verifier instead of native-tls, so the exporter no longer requires
+  OpenSSL. Container images still need a CA certificate bundle.
 - **nine_dev_site_lib:** the crate's SPDX `license` now lists `CC-BY-4.0` (Font Awesome
   Patreon icon) and `CC-BY-SA-4.0` (Forgejo icon).
 
@@ -42,8 +42,10 @@ and this project adheres to
 
 ### Added
 
-- `server` feature: `server::run` owns the Tokio runtime, SIGINT/SIGTERM graceful
-  shutdown, and telemetry flush after HTTP drains.
+- `server` feature: `server::run` owns the Tokio runtime, registers SIGINT/SIGTERM, and
+  flushes telemetry after the site's server returns. It passes the signal as
+  `Server.shutdown`; attach it with Axum's `with_graceful_shutdown` so requests drain
+  before the flush.
 - `startup::listen_addr` reads `HOST` (default `0.0.0.0`) and `PORT`.
 - `RequestMetrics::instrument` installs the middleware and labels catalog aliases as `static`.
 
