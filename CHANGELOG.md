@@ -42,8 +42,8 @@ and this project adheres to
 
 ### Added
 
-- `server` feature: `server::run` owns the Tokio runtime, registers SIGINT/SIGTERM, and
-  flushes telemetry after the site's server returns. It passes the signal as
+- `server` feature: `server::run` owns the Tokio runtime, registers SIGINT/SIGTERM
+  (Ctrl-C on Windows), and flushes telemetry after the site's server returns. It passes the signal as
   `Server.shutdown`; attach it with Axum's `with_graceful_shutdown` so requests drain
   before the flush.
 - `startup::listen_addr` reads `HOST` (default `0.0.0.0`) and `PORT`.
