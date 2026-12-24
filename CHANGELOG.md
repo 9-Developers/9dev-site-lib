@@ -8,6 +8,13 @@ and this project adheres to
 
 ## Unreleased
 
+### Fixed
+
+- **nine_dev_site_build:** `repository` metadata now points at the 9dev-site-lib repository
+  instead of Fulla.
+
+## nine_dev_site_lib - 0.13.0 (2026-12-23)
+
 ### Added
 
 - `nine_dev_site_lib::assets::icons::FORGEJO` for Forgejo links. Its artwork is
@@ -15,15 +22,16 @@ and this project adheres to
 
 ### Changed
 
-- **nine_dev_site_lib:** the `telemetry` OTLP exporter uses rustls (aws-lc-rs) with the
+- The `telemetry` OTLP exporter uses rustls (aws-lc-rs) with the
   platform certificate verifier instead of native-tls, so the exporter no longer requires
   OpenSSL. Container images still need a CA certificate bundle.
-- **nine_dev_site_lib:** the crate's SPDX `license` now lists `CC-BY-4.0` (Font Awesome
+- The crate's SPDX `license` now lists `CC-BY-4.0` (Font Awesome
   Patreon icon) and `CC-BY-SA-4.0` (Forgejo icon).
+- The build dependency on `nine_dev_site_build` moves from 0.2 to 1.0.0-rc.1.
 
 ### Fixed
 
-- Crate `repository` metadata now points at the 9dev-site-lib repository instead of Fulla.
+- `repository` metadata now points at the 9dev-site-lib repository instead of Fulla.
 
 ## nine_dev_site_build - 1.0.0-rc.1 (2026-11-27)
 

@@ -8,7 +8,7 @@ license = "BSD-3-Clause AND MIT AND 0BSD AND CC-BY-4.0 AND CC-BY-SA-4.0"
 name = "nine_dev_site_lib"
 readme.workspace = true
 repository.workspace = true
-version = "0.12.1"
+version = "0.13.0"
 
 [features]
 htmx = []

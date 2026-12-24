@@ -34,7 +34,7 @@ To retain the pre-0.12 default, set `PORT=3000`. Invalid values fail startup.
 
 ## HTTP telemetry for Grafana Cloud
 
-Use `nine_dev_site_lib = { version = "0.12", features = ["server"] }` to
+Use `nine_dev_site_lib = { version = "0.13", features = ["server"] }` to
 run an Axum server with graceful shutdown, JSON logs, and optional OTLP export.
 Load the environment and dispatch any CLI commands before starting the server:
 
@@ -158,7 +158,7 @@ To serve HTMX 4.0.0 from your own site, enable the `htmx` feature:
 
 ```toml
 [dependencies]
-nine_dev_site_lib = { version = "0.7", features = ["htmx"] }
+nine_dev_site_lib = { version = "0.13", features = ["htmx"] }
 ```
 
 Reference the script's fingerprinted URL in your Askama template:
