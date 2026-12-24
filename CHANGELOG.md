@@ -8,10 +8,17 @@ and this project adheres to
 
 ## Unreleased
 
+## nine_dev_site_build - 1.0.0-rc.2 (2026-12-23)
+
+### Changed
+
+- **Breaking:** `assets::Fingerprint`, `assets::FileAsset`, and `catalog::Registration` are
+  `#[non_exhaustive]`. Struct literals and exhaustive patterns for these types no longer
+  compile outside the crate; reading fields and constructing `Registration` variants still work.
+
 ### Fixed
 
-- **nine_dev_site_build:** `repository` metadata now points at the 9dev-site-lib repository
-  instead of Fulla.
+- `repository` metadata now points at the 9dev-site-lib repository instead of Fulla.
 
 ## nine_dev_site_lib - 0.13.0 (2026-12-23)
 

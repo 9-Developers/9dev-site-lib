@@ -12,6 +12,7 @@ use std::{collections::BTreeMap, fs, io, io::Write, path::Path};
 /// Alias paths are absolute, unescaped URL paths:
 /// e.g. `/Two Words.png` is served as `/Two%20Words.png`.
 #[derive(Clone, Copy, Debug)]
+#[non_exhaustive]
 pub enum Registration<'a> {
     /// One immutable, fingerprinted `/static/` URL.
     File(&'a str),

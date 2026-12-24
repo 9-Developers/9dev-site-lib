@@ -22,6 +22,7 @@ const PATH_ENCODE_SET: &AsciiSet = &NON_ALPHANUMERIC
 
 /// A content fingerprint and the root-relative URL that embeds it.
 #[derive(Clone, Debug, PartialEq, Eq)]
+#[non_exhaustive]
 pub struct Fingerprint {
     /// The first eight bytes of SHA-256 in lowercase hexadecimal, without ETag quotes.
     pub hash: String,
@@ -30,6 +31,7 @@ pub struct Fingerprint {
 }
 
 /// A regular file under the caller's public directory.
+#[non_exhaustive]
 pub struct FileAsset {
     /// Original UTF-8 filename relative to the root, with `/` separators.
     pub source: String,
